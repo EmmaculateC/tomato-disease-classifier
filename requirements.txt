@@ -1,0 +1,9 @@
+torch>=2.2.0
+torchvision>=0.17.0
+streamlit>=1.32.0
+gdown>=5.1.0
+numpy
+pillow
+scikit-learn
+matplotlib
+seaborn
