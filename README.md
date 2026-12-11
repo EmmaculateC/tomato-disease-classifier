@@ -2,8 +2,6 @@
 
 An end-to-end computer vision system built with **PyTorch** and deployed on **Streamlit Cloud** to classify 10 tomato foliar diseases while rejecting out-of-distribution inputs (non-tomato leaves and non-plant images).
 
-**🚀 Live Demo:** [Launch Tomato Disease Classifier on Streamlit Cloud](https://tomato-disease-classifier-lktfy7pkici7rc5nzbxdvy.streamlit.app/)
-
 ![App Preview](assets/app_preview.png)
 
 ## 1. Problem & Engineering Highlights
